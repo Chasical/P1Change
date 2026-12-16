@@ -7,10 +7,12 @@ P1Change is a RedCore module for **New Super Mario Bros. U** allows changing P1'
 - Yellow Toad
 - Blue Toad
 
-By conjunction, it also allows for:
+Also allows for:
 - P2-4 to select Mario
-- P1 to change characters in the Number of Players Menu (WIP)
+- P1 to change characters in the Number of Players Menu*
 - Saving and Loading per-player data
+
+\* - WIP. Functionally works as intended, but visual bugs due to layout issues
 
 ## Roadmap
 - Allow accessing Number of Players Menu from Gamepad
